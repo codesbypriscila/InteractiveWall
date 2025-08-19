@@ -1,0 +1,25 @@
+
+.custom-input-container{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 90%;
+    align-self: center;
+}
+
+.custom-input{
+    padding: 8px;
+    border: 0.3px solid #ccc;
+    border-radius: 7px;
+    width: 100%;
+}
+
+.custom-input:focus{
+    border: 0.3px solid #ccc;
+    outline-color: aqua;
+}
+
+.custom-input-label{
+    width: 100%;
+    text-align: left;
+}

@@ -1,0 +1,48 @@
+.post-display {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+.post-header {
+    margin-bottom: 15px;
+}
+
+.post-title {
+    margin: 0 0 10px 0;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.post-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.post-description {
+    margin: 15px 0;
+    line-height: 1.5;
+    color: #444;
+}
+
+.post-image, .post-video {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.post-author {
+    font-weight: 500;
+}
+
+.post-date {
+    font-style: italic;
+}
